@@ -1,0 +1,30 @@
+# Local configuration and credentials
+**/.env*
+!**/.env.example
+**/local.properties
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+
+# Dependencies, generated output, and local tooling
+**/node_modules/
+**/.next/
+**/out/
+**/build/
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.packages
+**/.pub-cache/
+**/.gradle/
+**/ios/Flutter/ephemeral/
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/flutter_export_environment.sh
+**/Pods/
+**/coverage/
+**/.idea/
+**/*.iml
+desktop.ini
